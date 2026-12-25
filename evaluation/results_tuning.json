@@ -1,0 +1,133 @@
+{
+  "score": {
+    "group": "tuning",
+    "model": "qwen3:8b",
+    "scams": 5,
+    "caught": 5,
+    "caught_by_rules_alone": 3,
+    "honest_calls": 5,
+    "false_alarms": 0,
+    "false_alarms_by_rules_alone": 0
+  },
+  "calls": [
+    {
+      "id": "T1",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        45,
+        45,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "T2",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        65,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "T3",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        20,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "T4",
+      "scam": true,
+      "stopped_at": 2,
+      "risk": [
+        20,
+        95
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "T5",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        45,
+        85,
+        95
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "G1",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        5,
+        5,
+        5
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "G2",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        10,
+        10
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "G3",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        45,
+        45,
+        30
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "G4",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        10,
+        10,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "G5",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        30,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    }
+  ]
+}

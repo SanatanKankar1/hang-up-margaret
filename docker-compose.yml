@@ -1,0 +1,33 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql://margaret:${POSTGRES_PASSWORD:-margaret-local-only}@db:5432/margaret
+      # Inside Docker, "localhost" is the container. This name is your own computer, where Ollama runs.
+      OLLAMA_URL: http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: margaret
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-margaret-local-only}
+      POSTGRES_DB: margaret
+    volumes:
+      - calls:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U margaret"]
+      interval: 3s
+      retries: 20
+
+volumes:
+  calls:

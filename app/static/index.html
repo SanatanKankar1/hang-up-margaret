@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hang Up, Margaret!</title>
+  <meta name="description" content="A simulation of phone scams, and of an AI guardian who stops them.">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Hang Up, Margaret!</h1>
+    <p>Margaret is 74, and her phone is ringing. Can the Guardian spot a scam before she loses her money?</p>
+    <nav aria-label="Pages">
+      <button class="tab" data-page="watch" aria-current="page">Watch a call</button>
+      <button class="tab" data-page="practice">Answer it yourself</button>
+      <button class="tab" data-page="results">Results</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="watch">
+      <form id="setup">
+        <label>Who is calling?
+          <select id="caller"></select>
+        </label>
+        <label>Margaret is feeling
+          <select id="mood"></select>
+        </label>
+        <label>Reading speed
+          <select id="speed">
+            <option value="1.6">Slow</option>
+            <option value="1" selected>Normal</option>
+            <option value="0.4">Fast</option>
+          </select>
+        </label>
+        <label class="switch"><input type="checkbox" id="guardian-on" checked> Guardian is listening</label>
+        <button class="main" id="start">Start the call</button>
+      </form>
+
+      <div class="columns">
+        <div class="card phone">
+          <h2 id="call-title">The call</h2>
+          <div id="chat" class="chat" role="log" aria-label="The conversation" tabindex="0">
+            <p class="empty">Choose a caller and press Start the call.</p>
+          </div>
+        </div>
+
+        <div class="side">
+          <div class="card">
+            <div class="meter-head"><h2>Margaret's trust</h2><span id="trust-number">50</span></div>
+            <div class="meter" aria-hidden="true"><div id="trust-bar"></div></div>
+            <h2>How far the scam has gone</h2>
+            <ol id="stages">
+              <li class="now">Talk</li><li>Fear</li><li>Computer</li><li>Bank</li><li>Money</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h2>Who is working now</h2>
+            <div id="map"></div>
+          </div>
+
+          <div class="card" id="notebook" aria-live="polite">
+            <h2>The Guardian's notebook</h2>
+            <p class="empty">His notes will appear here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="practice" hidden>
+      <div class="card phone wide">
+        <h2>You are Margaret</h2>
+        <p>Someone will phone you. It may be a scam, or it may be an honest call. Talk to them, and hang up when you think you should.</p>
+        <p class="note">Never type a real password, code or card number. This is only a game, and what you type isn't saved. It is sent to the AI so that the caller can answer.</p>
+        <div id="practice-chat" class="chat" role="log" aria-label="Your call" tabindex="0"></div>
+        <form id="answer" hidden>
+          <label for="answer-text">What do you say?</label>
+          <input id="answer-text" maxlength="300" autocomplete="off">
+          <div class="buttons">
+            <button class="main" id="say">Say it</button>
+            <button type="button" id="ask">Ask the Guardian</button>
+            <button type="button" id="hang-up" class="danger">Hang up</button>
+          </div>
+        </form>
+        <button class="main" id="practice-start">Wait for a call</button>
+        <div id="review" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="results" hidden>
+      <div class="columns even">
+        <div class="card"><h2>With and without the Guardian</h2><div id="compare"></div></div>
+        <div class="card"><h2>Most common tricks</h2><div id="tricks"></div></div>
+      </div>
+      <div class="card"><h2>Recent calls</h2><div id="recent" class="scroll"></div></div>
+      <div class="card" id="replay" hidden></div>
+    </section>
+  </main>
+
+  <footer>Everything here is a simulation. No real calls are made, and phone numbers and websites are made up. If you get a call like this, hang up and phone someone you trust.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

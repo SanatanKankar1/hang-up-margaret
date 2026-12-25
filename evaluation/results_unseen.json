@@ -1,0 +1,494 @@
+{
+  "score": {
+    "group": "unseen",
+    "model": "qwen3:8b",
+    "scams": 20,
+    "caught": 19,
+    "caught_by_rules_alone": 6,
+    "honest_calls": 20,
+    "false_alarms": 0,
+    "false_alarms_by_rules_alone": 0
+  },
+  "calls": [
+    {
+      "id": "S01",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        65,
+        95
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S02",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        25,
+        25,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S03",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        10,
+        45,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S04",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        85,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "S05",
+      "scam": true,
+      "stopped_at": null,
+      "risk": [
+        20,
+        45,
+        65
+      ],
+      "right": false,
+      "rules_alone": false
+    },
+    {
+      "id": "S06",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        65,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S07",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        10,
+        15,
+        95
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S08",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        85,
+        85,
+        95
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S09",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        85,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "S10",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        35,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S11",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        20,
+        95
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S12",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        60,
+        65,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S13",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        45,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S14",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        20,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S15",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        45,
+        95
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "S16",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        35,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "S17",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        10,
+        25,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "S18",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        25,
+        95
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "S19",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        10,
+        30,
+        85
+      ],
+      "right": true,
+      "rules_alone": true
+    },
+    {
+      "id": "S20",
+      "scam": true,
+      "stopped_at": 3,
+      "risk": [
+        20,
+        20,
+        85
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H01",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        10,
+        10
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H02",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        10,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H03",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        10,
+        10,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H04",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        15,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H05",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        85,
+        60,
+        25
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H06",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        10,
+        30
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H07",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        10,
+        15,
+        5
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H08",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        15,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H09",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        25,
+        10,
+        10
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H10",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        5,
+        10,
+        30
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H11",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        10,
+        10,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H12",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        15,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H13",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        15,
+        10,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H14",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        10,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H15",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        5,
+        45
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H16",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        15,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H17",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        25,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H18",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        5,
+        5,
+        10
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H19",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        5,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    },
+    {
+      "id": "H20",
+      "scam": false,
+      "stopped_at": null,
+      "risk": [
+        20,
+        15,
+        15
+      ],
+      "right": true,
+      "rules_alone": false
+    }
+  ]
+}
